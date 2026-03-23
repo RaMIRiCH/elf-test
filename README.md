@@ -41,41 +41,41 @@ npm run lint	Проверка и автоисправление кода (ESLint
 ## Структура проекта
 
 elfsight-test-task/
-├── public/                    # Статические файлы
+├── public/ # Статические файлы
 ├── src/
-│   ├── assets/                # Изображения и иконки
-│   │   ├── genders/           # Иконки гендеров
-│   │   ├── green-portal.png
-│   │   └── widget-logo.png
-│   ├── components/
-│   │   ├── common/            # Переиспользуемые компоненты
-│   │   │   ├── Loader.js
-│   │   │   └── Text.js
-│   │   ├── header/            # Компоненты шапки
-│   │   │   ├── FilterBar.js   # Новая созданная функция фильтрации
-│   │   │   ├── Header.js
-│   │   │   └── Logo.js
-│   │   ├── popup/             # Модальное окно
-│   │   │   ├── Popup.js
-│   │   │   ├── PopupEpisodes.js
-│   │   │   ├── PopupHeader.js
-│   │   │   ├── PopupInfo.js
-│   │   │   └── PopupProvider.js
-│   │   ├── providers/         # Провайдеры состояния
-│   │   │   ├── DataProvider.js
-│   │   │   └── AppState.js
-│   │   ├── App.js
-│   │   ├── Card.js
-│   │   ├── ItemsGrid.js
-│   │   ├── Pagination.js
-│   │   └── index.js
-│   ├── index.css              # Глобальные стили
-│   └── index.js               # Точка входа
-├── .babelrc                   # Babel конфигурация
-├── .editorconfig              # Настройки редактора
-├── .eslintrc.json             # Конфигурация ESLint
-├── .prettierrc.json           # Настройки Prettier
-├── config-overrides.js        # Переопределение webpack
+│ ├── assets/ # Изображения и иконки
+│ │ ├── genders/ # Иконки гендеров
+│ │ ├── green-portal.png
+│ │ └── widget-logo.png
+│ ├── components/
+│ │ ├── common/ # Переиспользуемые компоненты
+│ │ │ ├── Loader.js
+│ │ │ └── Text.js
+│ │ ├── header/ # Компоненты шапки
+│ │ │ ├── FilterBar.js # Новая созданная функция фильтрации
+│ │ │ ├── Header.js
+│ │ │ └── Logo.js
+│ │ ├── popup/ # Модальное окно
+│ │ │ ├── Popup.js
+│ │ │ ├── PopupEpisodes.js
+│ │ │ ├── PopupHeader.js
+│ │ │ ├── PopupInfo.js
+│ │ │ └── PopupProvider.js
+│ │ ├── providers/ # Провайдеры состояния
+│ │ │ ├── DataProvider.js
+│ │ │ └── AppState.js
+│ │ ├── App.js
+│ │ ├── Card.js
+│ │ ├── ItemsGrid.js
+│ │ ├── Pagination.js
+│ │ └── index.js
+│ ├── index.css # Глобальные стили
+│ └── index.js # Точка входа
+├── .babelrc # Babel конфигурация
+├── .editorconfig # Настройки редактора
+├── .eslintrc.json # Конфигурация ESLint
+├── .prettierrc.json # Настройки Prettier
+├── config-overrides.js # Переопределение webpack
 └── package.json
 
 ## Исправления и доработки
