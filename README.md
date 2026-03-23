@@ -25,11 +25,17 @@ npm 6.x или выше
 
 ## Установка и запуск
 
+```
 git clone https://github.com/RaMIRiCH/elf-test.git
+
 cd elfsight-test-task
+
 npm install
+
 npm start
+
 Приложение будет доступно по адресу http://localhost:3000.
+```
 
 ## Основные команды
 
