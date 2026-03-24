@@ -2,6 +2,7 @@
   "name": "elfsight-test-task",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://RaMIRiCH.github.io/elf-test",
   "scripts": {
     "predeploy": "npm run build",
     "start": "react-app-rewired start",
